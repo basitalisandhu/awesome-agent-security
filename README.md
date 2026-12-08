@@ -26,6 +26,7 @@ Brokers, gateways, policy engines and guardrails that sit between an agent and t
 
 - [jentic-one](https://github.com/jentic/jentic-one) - Self-hosted execution layer that connects agents to APIs, scopes what they can touch and keeps credentials out of the agent's hands.
 - [hermes-vault](https://github.com/asimons81/hermes-vault) - Local-first credential broker, scanner and encrypted vault for the Hermes agent.
+- [EgressGate](https://github.com/keinbk/egressgate) - Egress control for agent output: task classes TCP/UDP/ICMP, certificates bound to file hash with TTL before release, quarantine for inbound material, one-shot approval for destructive actions, audit log.
 - [ADR](https://github.com/uber/ADR) - Observability, security benchmarking and threat detection for enterprise AI agents, from Uber.
 - [invariant](https://github.com/invariantlabs-ai/invariant) - Guardrails and policy rules for agent tool calls and traces.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit for adding programmable guardrails to LLM-based conversational systems.
