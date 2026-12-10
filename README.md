@@ -60,6 +60,8 @@ Isolation for the code and processes an agent runs.
 - [nsjail](https://github.com/google/nsjail) - Process isolation with Linux namespaces, cgroups, rlimits and seccomp-bpf filters.
 - [agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox) - Kubernetes `Sandbox` resource and controller for isolated, stateful, singleton workloads such as agent runtimes, delegating isolation to runtimes like gVisor or Kata Containers.
 
+- [FinShield](https://github.com/finogeeks/finsafe) - Local Agent execution isolation with Windows AppContainer support and separate macOS/Linux CLI backends, distributed through a public release and documentation repository for a proprietary engine.
+
 ## Scanners for MCP servers and skills
 
 Tools that inspect MCP servers, agent skills, plugins and configuration before an agent loads them.
@@ -111,6 +113,8 @@ Attack frameworks, benchmarks and vulnerable targets for measuring how an agent 
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) - Code to reproduce MCP tool poisoning attacks.
 - [Damn Vulnerable MCP Server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - Deliberately vulnerable MCP server for learning and testing scanners.
 - [Agentic Security](https://github.com/msoedov/agentic_security) - Vulnerability scanner and red teaming kit for agent workflows and LLMs, with multi-step jailbreaks, fuzzing and multimodal attacks.
+
+- [Agent Safety Arena](https://github.com/finogeeks/agent-safety-arena) - Publisher-run Windows Agent safety evaluations across privacy, interaction, system and data scenarios, with recorded conditions, results and selected videos from the team developing FinShield.
 
 ### Offensive security agents and skills
 
