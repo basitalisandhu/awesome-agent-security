@@ -64,6 +64,7 @@ Isolation for the code and processes an agent runs.
 
 Tools that inspect MCP servers, agent skills, plugins and configuration before an agent loads them.
 
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - Zero-dependency, local-first scanner for agent harness configs, MCP server definitions, and skills; flags plaintext credentials, unpinned packages, curl-pipe-bash, hidden payloads, and wildcard permissions.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Scanner for agent skills that detects prompt injection, data exfiltration and supply-chain risks before installation.
 - [skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) - Security scanner for agent skills from Cisco AI Defense.
 - [agent-scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers and agent skills, maintained by Snyk.
