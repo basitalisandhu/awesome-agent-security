@@ -43,6 +43,7 @@ Brokers, gateways, policy engines and guardrails that sit between an agent and t
 - [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) - Developer-alpha encrypted, append-only knowledge store with scoped, expiring grants for agent access through MCP.
 - [agent-airlock](https://github.com/sattyamjjain/agent-airlock) - Deny-by-default contract layer for AI agent tool calls, with strict argument validation, ghost-argument stripping and self-healing retries, applied as one decorator.
 - [AEGIS](https://github.com/antropos17/Aegis) - Windows-first desktop oversight for AI agents with local monitoring, security reviews, opt-in action policies and MCP gateways.
+- [should-this-tool-call-run](https://github.com/9bzero/should-this-tool-call-run) - Offline pre-flight simulator for AI tool calls with blast radius, sequence analysis and safer rewrites.
 
 ## Sandboxes
 
@@ -77,6 +78,7 @@ Tools that inspect MCP servers, agent skills, plugins and configuration before a
 - [agent-security-skills](https://github.com/basitalisandhu/agent-security-skills) - Claude Code plugin and skill pack for agent security reviews: threat modelling, config audits, MCP server review and incident lookup.
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source local-first security scanner for OpenClaw agent skills that catches malicious ClawHub skills, prompt injection, credential theft and tampering before install.
 - [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) - Static security scanner for MCP-connected agent pipelines that finds misconfigurations, hardcoded secrets, tool poisoning, rug pulls and tainted data flows, and runs fully offline.
+- [is-this-skill-safe](https://github.com/9bzero/is-this-skill-safe) - Scans SKILL.md files and MCP configs for prompt injection, secret harvesting, exfiltration and hidden Unicode.
 
 ## Static analysis
 
@@ -88,6 +90,7 @@ Rules and analysers that find insecure agent code and workflows before they run.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) - Secret scanner for repositories, files and agent configuration.
 - [aibom](https://github.com/cisco-ai-defense/aibom) - Generates an AI bill of materials by scanning source code.
 - [whatileaked](https://github.com/selan-ai/whatileaked) - Scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set.
+- [is-this-agent-memory-safe](https://github.com/9bzero/is-this-agent-memory-safe) - Audits agent memory for poisoned instructions, hidden Unicode and Arabic/BiDi deception.
 
 ## Red teaming and evaluation
 
