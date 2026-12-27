@@ -111,6 +111,7 @@ Attack frameworks, benchmarks and vulnerable targets for measuring how an agent 
 - [mcp-injection-experiments](https://github.com/invariantlabs-ai/mcp-injection-experiments) - Code to reproduce MCP tool poisoning attacks.
 - [Damn Vulnerable MCP Server](https://github.com/harishsg993010/damn-vulnerable-MCP-server) - Deliberately vulnerable MCP server for learning and testing scanners.
 - [Agentic Security](https://github.com/msoedov/agentic_security) - Vulnerability scanner and red teaming kit for agent workflows and LLMs, with multi-step jailbreaks, fuzzing and multimodal attacks.
+- [n8n-approval-gate-bench](https://github.com/rule-of-two-audit/n8n-approval-gate-bench) - Offline test bench for n8n sendAndWait approval gates with 44 synthetic scenarios and a zero-network workflow JSON sanitizer.
 
 ### Offensive security agents and skills
 
