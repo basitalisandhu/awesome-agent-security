@@ -78,6 +78,8 @@ Tools that inspect MCP servers, agent skills, plugins and configuration before a
 - [Ironheights](https://github.com/Frank-Masciopinto/ironheights) - Open-source local-first security scanner for OpenClaw agent skills that catches malicious ClawHub skills, prompt injection, credential theft and tampering before install.
 - [agent-audit-kit](https://github.com/sattyamjjain/agent-audit-kit) - Static security scanner for MCP-connected agent pipelines that finds misconfigurations, hardcoded secrets, tool poisoning, rug pulls and tainted data flows, and runs fully offline.
 
+- [ManifestSift](https://github.com/Ajayprakashk7/manifestsift) - Offline security scanner for MCP configs and Agent Skills, with a CLI, GitHub Action and SARIF output.
+
 ## Static analysis
 
 Rules and analysers that find insecure agent code and workflows before they run.
